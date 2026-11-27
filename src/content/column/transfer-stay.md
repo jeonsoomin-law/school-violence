@@ -3,7 +3,7 @@ title: 강제전학 집행정지, 전학 통보를 받은 뒤 며칠 안에 무�
 slug: transfer-stay
 description: 8호 전학 조치는 행정심판이나 행정소송을 제기해도 자동으로 멈추지 않습니다. 통보 직후 확인할 신청 절차, 판단 기준, 집행정지 이후 달라지는 점을 정리했습니다.
 publishDate: 2026-11-01
-updatedDate: ''
+updatedDate: 2026-11-27
 category: 집행정지
 keywords:
   - 강제전학 집행정지
@@ -76,5 +76,3 @@ draft: false
 
 - [학폭 조치 취소 행정심판, 90일 기간과 집행정지 신청](/column/appeal/)
 - [학교폭력 조치 1호~9호, 생활기록부에는 어떻게 남을까](/column/school-violence-record-guide/)
-
-#강제전학집행정지 #강제전학 #8호전학 #학폭전학 #학폭집행정지 #전학처분취소 #학폭행정심판 #학폭행정소송 #학폭위불복 #학교폭력전문변호사

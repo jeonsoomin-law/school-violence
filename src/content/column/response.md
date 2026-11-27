@@ -3,9 +3,11 @@ title: 학교폭력 절차와 소년사건이 함께 문제 될 때, 학교폭�
 slug: response
 description: 학교폭력은 학폭위 절차뿐 아니라 폭행·협박 등 사안에 따라 소년사건으로 이어질 수 있어 초기 진술과 증거를 신중히 준비해야 합니다.
 publishDate: 2026-09-14
-updatedDate: ''
+updatedDate: 2026-11-27
 category: 형사·소년보호
-keywords: []
+keywords:
+  - 소년보호사건
+  - 학교폭력 소년사건
 cover: ''
 toc: true
 faq: []

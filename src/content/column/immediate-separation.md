@@ -3,7 +3,7 @@ title: 학폭 즉시분리와 긴급조치, 7일이 지나면 가해학생은 �
 slug: immediate-separation
 description: 학폭 신고 후 7일의 범위에서 이루어지는 즉시분리와 분리 종료 뒤 요청하는 긴급조치의 차이, 맞신고가 늘어나는 이유와 출석정지·학급교체 요청의 현실을 정리했습니다.
 publishDate: 2026-11-03
-updatedDate: ''
+updatedDate: 2026-11-27
 category: 학교폭력대책심의위원회
 keywords:
   - 학폭 즉시분리
@@ -88,5 +88,3 @@ draft: false
 
 - [피해학생 보호조치, 학폭위 결정 전에도 요청할 수 있을까](/column/victim-protection-measures/)
 - [학폭위 확인서(진술서) 작성법 — 제출 전 반드시 확인할 5가지](/column/student-statement/)
-
-#학폭즉시분리 #즉시분리 #학폭긴급조치 #학교폭력긴급조치 #맞폭 #학폭맞신고 #학폭출석정지 #학급교체 #학폭위 #학교폭력전문변호사

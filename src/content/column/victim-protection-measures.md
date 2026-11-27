@@ -3,7 +3,7 @@ title: 피해학생 보호조치, 학폭위 결정 전에도 요청할 수 있�
 slug: victim-protection-measures
 description: 피해학생 보호조치는 심리상담, 일시보호, 치료·요양, 학급교체 등으로 나뉩니다. 학폭위 결정 전 긴급보호 요청, 결석 처리, 비용 부담까지 조문을 기준으로 정리했습니다.
 publishDate: 2026-11-02
-updatedDate: ''
+updatedDate: 2026-11-27
 category: 피해학생 보호(신고)
 keywords:
   - 피해학생 보호조치
@@ -76,5 +76,3 @@ draft: false
 
 - [피해학생 조력이 필요한 학교폭력 절차, 신고 후 준비해야 할 대응 기준](/column/schoolbullying-victim/)
 - [학교장 자체해결제 요건 4가지와 실제로 다투게 되는 지점](/column/school-violence-process/)
-
-#피해학생보호조치 #학교폭력피해학생 #학폭긴급보호 #학폭분리 #학급교체 #학폭치료비 #학교안전공제회 #학폭위 #학교폭력신고 #학교폭력전문변호사
