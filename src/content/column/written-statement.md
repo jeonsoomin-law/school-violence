@@ -1,9 +1,9 @@
 ---
-title: 학폭위 서면진술서, 출석 못 할 때 쓰는 법과 출석이 유리한 이유
+title: 학폭위 서면진술서 쓰는 법, 출석과 서면 제출의 차이
 slug: written-statement
 description: 학폭위에 출석하지 못할 때 내는 서면 진술(의견)서의 항목별 작성법과, 출석 의무가 없어도 학생 본인이 직접 출석하는 것이 유리한 이유를 정리했습니다.
 publishDate: 2026-11-04
-updatedDate: 2026-11-27
+updatedDate: 2026-11-29
 category: 학교폭력대책심의위원회
 keywords:
   - 학폭위 서면진술서
