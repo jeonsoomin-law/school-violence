@@ -1,9 +1,9 @@
 ---
-title: 학교폭력 전담조사관, 확인서를 쓰기 전에 신고 내용부터 특정받아야 하는 이유
+title: 학교폭력 전담조사관 조사, 확인서 쓰기 전 확인할 것
 slug: school-violence-investigator
 description: 학교폭력 전담조사관의 법적 근거와 출석·진술 요청의 성격, 확인서 전에 신고 내용을 특정받아야 하는 이유, 조사 단계의 잘못을 뒤에 다투기 어려운 이유를 조문과 판결로 정리합니다.
 publishDate: 2026-11-25
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 학교폭력대책심의위원회
 keywords:
   - 학교폭력 전담조사관

@@ -1,9 +1,9 @@
 ---
-title: 소년분류심사원 위탁, 입소 뒤 심리 기일 전에 취소·변경을 구할 수 있는 이유
+title: 소년분류심사원 위탁, 입소 뒤 취소·변경을 구하는 방법
 slug: juvenile-classification-center
 description: 소년분류심사원 위탁이 어떤 결정이고 언제 내려지는지, 위탁 기간과 분류심사 결과가 처분에 미치는 영향, 위탁결정 취소·변경을 구하는 방법을 조문과 함께 정리합니다.
 publishDate: 2026-11-10
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 형사·소년보호
 keywords:
   - 소년분류심사원

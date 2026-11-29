@@ -1,9 +1,9 @@
 ---
-title: 학교폭력 5호, 다른 조치에 붙는 특별교육과 달리 기록에 남고 다툴 수 있는 이유
+title: 학교폭력 5호 특별교육, 기록과 불복 방법
 slug: special-education-5
 description: 학교폭력 5호(특별교육 이수·심리치료)는 다른 조치에 붙는 제17조 제3항의 특별교육과 근거·기재·불복이 다릅니다. 점수 없이 붙는 이유와 생활기록부·불복·과태료를 정리합니다.
 publishDate: 2026-11-17
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 학교폭력대책심의위원회
 keywords:
   - 학교폭력 5호

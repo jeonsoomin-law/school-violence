@@ -1,9 +1,9 @@
 ---
-title: 학교폭력 형사고소, 언제 하느냐에 따라 학폭위와 불복 절차의 결과가 달라지는 이유
+title: 학교폭력 형사고소 시기, 학폭위·불복 절차에 미치는 영향
 slug: school-violence-criminal-complaint
 description: 학교폭력 형사고소를 언제 하느냐에 따라 학폭위와 불복 절차에 미치는 영향이 달라집니다. 고소 시점 세 가지, 혐의없음의 위험, 고소기간·취소·이의신청을 조문으로 정리합니다.
 publishDate: 2026-11-20
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 형사·소년보호
 keywords:
   - 학교폭력 형사고소

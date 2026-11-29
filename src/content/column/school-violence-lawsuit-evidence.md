@@ -1,9 +1,9 @@
 ---
-title: 학교폭력 행정소송, 학폭위 기록을 법정에서 다시 따질 수 있어 결과가 바뀌는 이유
+title: 학교폭력 행정소송, 학폭위 기록을 다시 다투는 방법
 slug: school-violence-lawsuit-evidence
 description: 학교폭력 행정소송에서는 학폭위 기록이 법정에 제출되고 증인·문서제출명령·사실조회로 진술의 신빙성을 다툴 수 있습니다. 증거 수단, 피해학생 참여, 판결 효력을 조문으로 정리합니다.
 publishDate: 2026-11-23
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 불복절차(행정심판ㆍ행정소송)
 keywords:
   - 학교폭력 행정소송

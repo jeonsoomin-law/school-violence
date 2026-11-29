@@ -1,9 +1,9 @@
 ---
-title: 교사 아동학대 신고 절차, 사례판단·수사에 교육감 의견이 먼저 들어가야 하는 이유
+title: 교사 아동학대 신고 절차와 교육감 의견 제출
 slug: teacher-child-abuse-procedure
 description: 교사가 아동학대로 신고되면 지자체 사례판단과 수사가 함께 진행됩니다. 교육감 의견 제출, 검사의 처분, 직위해제와 취업제한을 조문으로 정리합니다.
 publishDate: 2026-11-20
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 교원소청
 keywords:
   - 교사 아동학대 신고 절차

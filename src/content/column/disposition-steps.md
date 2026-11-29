@@ -1,9 +1,9 @@
 ---
-title: 학교폭력 처분 단계, 신고부터 조치 결정까지 첫 2주가 결과를 정하는 이유
+title: 학교폭력 처분 단계, 신고부터 조치 결정까지
 slug: disposition-steps
 description: 학교폭력 처분 단계를 신고 접수, 분리, 사안 조사, 자체해결, 심의위원회, 조치 결정, 불복 순으로 근거와 시한을 붙여 정리하고 결과가 첫 2주에 정해지는 이유를 설명합니다.
 publishDate: 2026-11-12
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 학교폭력대책심의위원회
 keywords:
   - 학교폭력 처분 단계

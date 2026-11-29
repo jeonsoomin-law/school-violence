@@ -1,9 +1,9 @@
 ---
-title: 학폭위 회의록 청구방법, 불복 전에 받아야 조치의 근거를 다툴 수 있는 이유
+title: 학폭위 회의록 청구방법과 불복 전 확인할 내용
 slug: committee-minutes
 description: 학폭위 회의록은 당사자가 신청하면 개인정보를 빼고 공개해야 하는 문서입니다. 신청할 곳, 가려지는 부분, 회의록에서 확인할 것, 거부됐을 때 다투는 길을 조문과 판례로 정리합니다.
 publishDate: 2026-11-27
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 불복절차(행정심판ㆍ행정소송)
 keywords:
   - 학폭위 회의록 청구방법

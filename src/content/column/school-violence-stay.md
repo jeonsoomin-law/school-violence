@@ -1,9 +1,9 @@
 ---
-title: 학폭 집행정지, 1·2호는 거의 인정되지 않고 출석정지부터 실익이 생기는 이유
+title: 학폭 집행정지, 조치 호수별 인용 가능성
 slug: school-violence-stay
 description: 학폭 집행정지는 조치마다 실익이 다릅니다. 1·2호가 잘 인정되지 않는 이유, 출석정지 이상은 이행 전에 신청해야 하는 이유, 인용 뒤 생기부 삭제를 조문과 판례로 정리합니다.
 publishDate: 2026-11-26
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 불복절차(행정심판ㆍ행정소송)
 keywords:
   - 학폭 집행정지

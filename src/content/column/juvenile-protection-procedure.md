@@ -1,9 +1,9 @@
 ---
-title: 소년보호사건 절차, 심리 기일 전에 처분이 정해지는 이유
+title: 소년보호사건 절차, 심리 기일 전에 준비할 것
 slug: juvenile-protection-procedure
 description: 소년보호사건의 송치, 심리개시 결정, 조사관 조사, 심리 기일, 보호처분과 항고 절차를 소년법 조문과 함께 정리하고, 처분이 심리 기일 전에 정해지는 이유를 설명합니다.
 publishDate: 2026-11-05
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 형사·소년보호
 keywords:
   - 소년보호사건

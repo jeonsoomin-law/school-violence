@@ -1,9 +1,9 @@
 ---
-title: 초등 학폭 처분 단계, 저학년 사건일수록 심의위원회 전에 끝내야 하는 이유
+title: 초등 학폭 처분 단계, 심의위원회 전 해결 방법
 slug: elementary-disposition-steps
 description: 초등 학폭 처분 단계에서 중·고등학교와 달라지는 점(퇴학 불가, 촉법소년, 보호자 특별교육)과 저학년 관계회복 숙려제, 2026년 대법원 판결을 조문과 함께 정리합니다.
 publishDate: 2026-11-16
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 학교폭력대책심의위원회
 keywords:
   - 초등 학폭 처분 단계

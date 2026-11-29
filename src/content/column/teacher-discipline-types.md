@@ -1,9 +1,9 @@
 ---
-title: 교원 징계 종류, 같은 비위라도 징계사유를 무엇으로 받느냐가 결과를 가르는 이유
+title: 교원 징계 종류와 징계사유별 결과 차이
 slug: teacher-discipline-types
 description: 견책부터 파면까지 교원 징계의 종류와 효력, 승진·보수·연금에 미치는 영향을 정리하고, 같은 비위라도 징계사유를 무엇으로 받느냐가 결과를 가르는 이유를 설명합니다.
 publishDate: 2026-11-11
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 교원소청
 keywords:
   - 교원 징계 종류

@@ -1,9 +1,9 @@
 ---
-title: 학폭 합의금, 심의위원회 전과 후에 협상의 무게가 달라지는 이유
+title: 학폭 합의금, 심의위원회 전후 협상 차이
 slug: settlement-money
 description: 학폭 합의금이 학폭위 조치, 형사 절차, 민사 손해배상에서 각각 어떻게 작용하는지와 합의 시점, 치료비, 합의서, 소멸시효를 조문과 함께 정리합니다.
 publishDate: 2026-11-19
-updatedDate: ''
+updatedDate: 2026-11-29
 category: 학교폭력대책심의위원회
 keywords:
   - 학폭 합의금
