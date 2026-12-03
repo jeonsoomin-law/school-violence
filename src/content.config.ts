@@ -19,8 +19,8 @@ const column = defineCollection({
     title: z.string(),
     /** 메타 디스크립션. 한글 70~90자 (넘으면 검색결과에서 잘림) */
     description: z.string(),
+    /** 최종 수정일은 따로 입력받지 않고 저장 시각으로 자동 표시합니다. (src/lib/lastmod.ts) */
     publishDate: z.coerce.date(),
-    updatedDate: z.preprocess(emptyToUndefined, z.coerce.date().optional()),
     /**
      * 목록 필터용 카테고리.
      * 고를 수 있는 값은 src/data/categories.json 에 들어 있고, 관리자 화면 → "분류 관리" 에서 편집합니다.

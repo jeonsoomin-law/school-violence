@@ -127,6 +127,25 @@ export function faqSchema(faq: { q: string; a: string }[]) {
   };
 }
 
+/** Service 에는 수정일 항목이 없어, 업무분야 페이지의 최종 수정일은 WebPage 로 알립니다. */
+export function webPageSchema(opts: {
+  name: string;
+  description: string;
+  url: string;
+  dateModified?: Date;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': absoluteUrl(opts.url),
+    url: absoluteUrl(opts.url),
+    name: opts.name,
+    description: opts.description,
+    inLanguage: 'ko-KR',
+    ...(opts.dateModified ? { dateModified: opts.dateModified.toISOString() } : {}),
+  };
+}
+
 /** 업무분야 랜딩용 */
 export function serviceSchema(opts: { name: string; description: string; url: string }) {
   return {

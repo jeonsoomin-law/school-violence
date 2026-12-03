@@ -82,14 +82,7 @@ collections:
         date_format: YYYY-MM-DD
         time_format: false
         picker_utc: false
-      - label: 최종 수정일
-        name: updatedDate
-        widget: datetime
-        date_format: YYYY-MM-DD
-        time_format: false
-        picker_utc: false
-        required: false
-        hint: 내용을 크게 고쳤을 때만 채우세요. 검색엔진에 갱신 신호가 됩니다.
+        hint: 처음 올린 날짜입니다. 최종 수정일은 글을 저장할 때 자동으로 반영되니 따로 적지 않아도 됩니다.
       - label: 분류
         name: category
         widget: relation
@@ -169,6 +162,7 @@ collections:
         date_format: YYYY-MM-DD
         time_format: false
         picker_utc: false
+        hint: 처음 올린 날짜입니다. 최종 수정일은 글을 저장할 때 자동으로 반영되니 따로 적지 않아도 됩니다.
       - label: 분류
         name: category
         widget: relation

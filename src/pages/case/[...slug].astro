@@ -5,7 +5,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import CtaSection from '../../components/CtaSection.astro';
 import RelatedByCategory from '../../components/RelatedByCategory.astro';
+import PostDates from '../../components/PostDates.astro';
+import { modifiedDate } from '../../lib/lastmod';
 import { articleSchema } from '../../lib/schema';
+import { ATTORNEY } from '../../consts';
 
 export const getStaticPaths = (async () => {
   const cases = await getCollection('case', ({ data }) => !data.draft);
@@ -16,6 +19,7 @@ const { entry } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
 const url = `/case/${entry.id}/`;
+const modified = modifiedDate(url, d.publishDate);
 
 const crumbs = [
   { name: '해결사례', href: '/case/' },
@@ -35,6 +39,7 @@ const crumbs = [
       description: d.description,
       url,
       datePublished: d.publishDate,
+      dateModified: modified,
       keywords: d.keywords,
     }),
   ]}
@@ -47,6 +52,11 @@ const crumbs = [
         <span class="tag tag--accent">{d.category}</span>
         <h1>{d.title}</h1>
         <p class="cs__lead">{d.description}</p>
+        <p class="meta cs__meta">
+          <span>{ATTORNEY.name} {ATTORNEY.jobTitle}</span>
+          <span aria-hidden="true"> · </span>
+          <PostDates published={d.publishDate} modified={modified} />
+        </p>
       </header>
 
       <dl class="cs__facts">
@@ -100,6 +110,10 @@ const crumbs = [
   .cs__lead {
     font-size: 1.0625rem;
     color: var(--ink-2);
+  }
+  .cs__meta {
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
     margin: 0;
   }
   .cs__facts {

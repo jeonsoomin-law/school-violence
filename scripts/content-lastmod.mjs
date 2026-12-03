@@ -1,6 +1,6 @@
 /**
  * 사이트맵의 <lastmod>(마지막 수정일)를 페이지마다 실제 값으로 채우기 위한 날짜표를 만듭니다.
- * astro.config.mjs 의 sitemap 설정에서 불러 씁니다. 따로 실행할 일은 없습니다.
+ * astro.config.mjs 의 sitemap 설정과 글 페이지(src/lib/lastmod.ts)에서 불러 씁니다. 따로 실행할 일은 없습니다.
  *
  * 왜 필요한가:
  *   예전에는 모든 페이지의 lastmod 가 "배포한 시각" 으로 똑같이 찍혔습니다.

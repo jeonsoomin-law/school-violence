@@ -6,6 +6,8 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Faq from '../../components/Faq.astro';
 import CtaSection from '../../components/CtaSection.astro';
 import RelatedByCategory from '../../components/RelatedByCategory.astro';
+import PostDates from '../../components/PostDates.astro';
+import { modifiedDate } from '../../lib/lastmod';
 import { articleSchema, faqSchema } from '../../lib/schema';
 import { ATTORNEY } from '../../consts';
 
@@ -18,6 +20,7 @@ const { entry } = Astro.props;
 const { Content, headings } = await render(entry);
 const d = entry.data;
 const url = `/column/${entry.id}/`;
+const modified = modifiedDate(url, d.publishDate);
 
 const crumbs = [
   { name: '칼럼', href: '/column/' },
@@ -25,10 +28,6 @@ const crumbs = [
 ];
 
 const toc = d.toc ? headings.filter((h) => h.depth === 2) : [];
-
-const fmt = (date: Date) =>
-  `${date.getFullYear()}년 ${date.getMonth() + 1}월 ${date.getDate()}일`;
-
 ---
 
 <BaseLayout
@@ -42,7 +41,7 @@ const fmt = (date: Date) =>
       description: d.description,
       url,
       datePublished: d.publishDate,
-      dateModified: d.updatedDate,
+      dateModified: modified,
       image: d.cover,
       keywords: d.keywords,
     }),
@@ -60,8 +59,7 @@ const fmt = (date: Date) =>
         <p class="meta art__meta">
           <span>{ATTORNEY.name} {ATTORNEY.jobTitle}</span>
           <span aria-hidden="true"> · </span>
-          <time datetime={d.publishDate.toISOString()}>{fmt(d.publishDate)}</time>
-          {d.updatedDate && <span> (최종 수정 {fmt(d.updatedDate)})</span>}
+          <PostDates published={d.publishDate} modified={modified} />
         </p>
       </header>
 

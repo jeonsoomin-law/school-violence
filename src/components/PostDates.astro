@@ -1,0 +1,25 @@
+---
+import { formatKoreanDate } from '../lib/lastmod';
+
+interface Props {
+  /** 발행일이 없는 글(업무분야)은 최종 수정일만 보여줍니다 */
+  published?: Date;
+  modified?: Date;
+}
+const { published, modified } = Astro.props;
+
+const publishedText = published && formatKoreanDate(published);
+const modifiedText = modified && formatKoreanDate(modified);
+/** 발행한 날 그대로면 같은 날짜를 두 번 쓰지 않습니다 */
+const showModified = modified && modifiedText !== publishedText;
+---
+
+{published && <time datetime={published.toISOString()}>{publishedText}</time>}
+{
+  showModified &&
+    (published ? (
+      <span> (최종 수정 <time datetime={modified.toISOString()}>{modifiedText}</time>)</span>
+    ) : (
+      <span>최종 수정 <time datetime={modified.toISOString()}>{modifiedText}</time></span>
+    ))
+}

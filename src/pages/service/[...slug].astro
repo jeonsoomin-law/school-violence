@@ -6,7 +6,9 @@ import PageHero from '../../components/PageHero.astro';
 import Faq from '../../components/Faq.astro';
 import CtaSection from '../../components/CtaSection.astro';
 import RelatedByCategory from '../../components/RelatedByCategory.astro';
-import { faqSchema, serviceSchema } from '../../lib/schema';
+import PostDates from '../../components/PostDates.astro';
+import { modifiedDate } from '../../lib/lastmod';
+import { faqSchema, serviceSchema, webPageSchema } from '../../lib/schema';
 
 export const getStaticPaths = (async () => {
   const services = await getCollection('service', ({ data }) => !data.draft);
@@ -17,6 +19,7 @@ const { entry } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
 const url = `/service/${entry.id}/`;
+const modified = modifiedDate(url);
 
 const crumbs = [
   { name: '업무분야', href: '/service/' },
@@ -41,6 +44,7 @@ const heroKey = HERO[entry.id] ?? '';
   breadcrumbs={crumbs}
   jsonLd={[
     serviceSchema({ name: d.title, description: d.description, url }),
+    webPageSchema({ name: d.title, description: d.description, url, dateModified: modified }),
     ...(d.faq.length ? [faqSchema(d.faq)] : []),
   ]}
 >
@@ -71,6 +75,13 @@ const heroKey = HERO[entry.id] ?? '';
       <div class="prose svc__body">
         <Content />
         <Faq items={d.faq} />
+        {
+          modified && (
+            <p class="meta svc__meta">
+              <PostDates modified={modified} />
+            </p>
+          )
+        }
       </div>
 
       {/* 같은 분류의 칼럼·해결사례·후기를 붙여 내부링크를 만듭니다. */}
@@ -90,6 +101,10 @@ const heroKey = HERO[entry.id] ?? '';
   .svc__related {
     max-width: 880px;
     margin-inline: auto;
+  }
+
+  .svc__meta {
+    margin-top: 2rem;
   }
 
   .svc__points {
