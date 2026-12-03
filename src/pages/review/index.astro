@@ -151,6 +151,14 @@ const fmt = (d: Date) => `${d.getFullYear()}.${String(d.getMonth() + 1).padStart
   .rv__body :global(blockquote p:last-child) {
     margin-bottom: 0;
   }
+  /* 휴대폰 캡처처럼 세로로 긴 사진이 카드 폭만큼 커져 화면 몇 장을 차지하지 않도록 높이를 묶는다.
+     가로 사진은 그대로 카드 폭에 맞춰진다. */
+  .rv__body :global(img) {
+    width: auto;
+    max-height: 900px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
   .rv__meta {
     margin: 1rem 0 0;
     padding-top: 0.9rem;
