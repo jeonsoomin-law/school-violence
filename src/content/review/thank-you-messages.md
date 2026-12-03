@@ -1,5 +1,5 @@
 ---
-title: 학교폭력 피해학생의 감사문자
+title: 학교폭력 피해학생 보호자의 감사문자
 slug: thank-you-messages
 publishDate: 2026-12-03
 category: 학교폭력대책심의위원회
