@@ -44,8 +44,10 @@ const dateStr = date
   .pc h3 {
     font-size: 1.0625rem;
   }
+  /* 남는 높이는 여백으로 채웁니다. flex: 1 로 늘리면 말줄임 아래에 4번째 줄이 드러납니다. */
   .pc > p:not(.pc__foot) {
-    flex: 1;
+    flex: none;
+    margin-bottom: auto;
     display: -webkit-box;
     -webkit-line-clamp: 3;
     line-clamp: 3;
