@@ -132,7 +132,7 @@ export const VERIFICATION = {
  */
 export const ANALYTICS = {
   /** 네이버 애널리틱스 — 발급받은 스크립트의 wcs_add["wa"] 값 */
-  naver: '1be55bc77b22d10',
+  naver: '8e26e5b455bed8',
   /** 구글 애널리틱스(GA4) 측정 ID (G- 로 시작). 구글 태그(gtag.js)로 사이트에 직접 연결합니다. */
   googleAnalytics: 'G-XZ200SJ1GE',
   /**
